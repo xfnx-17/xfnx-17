@@ -20,7 +20,7 @@
 class xfnx:
     education  = "Computer Science Student"
     focus      = ["Cybersecurity", "AI / Deep Learning", "Automation"]
-    languages  = ["Python", "C++", "Java", "JavaScript"]
+    languages  = ["Python", "C++", "Kotlin", "TypeScript", "JavaScript", "Dart"]
     hobbies    = ["CTF Challenges", "Building Security Tools", "ML Research"]
 ```
 
@@ -28,19 +28,24 @@ class xfnx:
 
 ## 🛠️ Tech Stack
 
-### 🚀 Languages & Frameworks
+### 💻 Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,html,css,js,django,bash" alt="Languages & Frameworks" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,kotlin,ts,js,dart,bash,powershell" alt="Python, C++, Kotlin, TypeScript, JavaScript, Dart, Bash, PowerShell" />
 </p>
 
-### 🤖 AI / Deep Learning / Data
+### 🚀 Frameworks & Data
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,mysql" alt="AI & Data" />
+  <img src="https://skillicons.dev/icons?i=flutter,react,vite,django,firebase,sqlite" alt="Flutter, React, Vite, Django, Firebase, SQLite" />
+</p>
+
+### 🤖 AI / Deep Learning
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch, OpenCV" />
 </p>
 
 ### 🔧 Tools & Environment
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,kali,windows" alt="Tools & Environment" />
+  <img src="https://skillicons.dev/icons?i=git,github,cmake,androidstudio,vscode,linux,kali,windows" alt="Git, GitHub, CMake, Android Studio, VS Code, Linux, Kali, Windows" />
 </p>
 
 ---
@@ -74,9 +79,7 @@ class xfnx:
   </tr>
   <tr>
     <td width="50%">
-      <h3 align="center">🔍 DorkHunter</h3>
-      <p align="center">
-      </p>
+      <h3 align="center">🔍 <a href="https://github.com/xfnx-17/DorkHunter">DorkHunter</a></h3>
       <p align="center">
         A specialized <strong>security reconnaissance tool</strong> that uses Google dorks via Serper.dev to discover potentially vulnerable URLs, with automated <strong>time-based & boolean-blind SQL injection</strong> testing built in.
       </p>
@@ -87,17 +90,59 @@ class xfnx:
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">🚗 Deep Learning ANPR</h3>
-      <p align="center">
-        </a>
-      </p>
+      <h3 align="center">🚗 <a href="https://github.com/xfnx-17/DEEP-LEARNING-ANPR-FOR-AUTOMATED-ACCESS-CONTROL-IN-A-UNIVERSITY-CAMPUS-ENVIRONMENT">Deep Learning ANPR</a></h3>
       <p align="center">
         An end-to-end <strong>Automatic Number Plate Recognition (ANPR)</strong> pipeline using YOLO for detection and PaddleOCR for recognition, designed for automated university campus access control.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=flat-square&logo=pytorch&logoColor=white"/>
         <img src="https://img.shields.io/badge/Computer%20Vision-9B59B6?style=flat-square"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">🗺️ <a href="https://github.com/xfnx-17/SafeSpot">SafeSpot</a></h3>
+      <p align="center">
+        A <strong>map of safety indicators</strong> at fuel stations, R&amp;R areas, lay-bys and parks in Kuala Kangsar, Perak. New assessments stay pending until an admin approves them. <a href="https://startleteknologimultimed-a39ca.web.app">Live site</a>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white"/>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">🚩 <a href="https://xfnx-17.github.io/github.io/">CTF Writeups</a></h3>
+      <p align="center">
+        My <strong>CTF challenge writeups</strong>, sorted by event and category. <a href="https://github.com/xfnx-17/github.io">Source code</a>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CTF-red?style=flat-square"/>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🤝 Open Source
+
+<table>
+  <tr>
+    <td>
+      <h3 align="center">📅 <a href="https://github.com/zis3c/USAS-Class-Timetable">USAS Class Timetable</a></h3>
+      <p align="center">
+        A class timetable app for Universiti Sultan Azlan Shah students. I added two <strong>lock screen wallpaper designs</strong>, minimal and liquid glass, and the <strong>iPhone and Android sizes</strong>.
+      </p>
+      <p align="center">
+        <a href="https://github.com/zis3c/USAS-Class-Timetable/pull/8"><img src="https://img.shields.io/badge/PR%20%238-merged-8250DF?style=flat-square&logo=github&logoColor=white" alt="Pull request 8, merged"/></a>
+        <a href="https://github.com/zis3c/USAS-Class-Timetable/pull/10"><img src="https://img.shields.io/badge/PR%20%2310-merged-8250DF?style=flat-square&logo=github&logoColor=white" alt="Pull request 10, merged"/></a>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/>
       </p>
     </td>
   </tr>
